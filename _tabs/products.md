@@ -19,7 +19,7 @@ and after-sales costs.
 |---|---|---:|---|---|
 | SimpleFOC Controller | PCBA / DIY kit | $39–89 | Robotics and motor-control developers | First commercial release |
 | Word Clock | Finished unit / DIY kit | $69–129 | DIY, design, and gift market | Market validation |
-| USB DAQ | PCBA / complete device | $199–499 | Research, acoustics, vibration, industrial R&D | Engineering validation |
+| USB DAQ (OASIS-ERIS based) | PCBA / complete device | $199–499 | Research, acoustics, vibration, industrial R&D | Engineering validation |
 | Acoustic Camera | Dev kit / instrument | TBD | Acoustic research and equipment inspection | Long-term flagship |
 
 ## 01 — SimpleFOC Controller
@@ -45,12 +45,22 @@ readout, configured from a phone browser.
 - **Included:** PCB, silkscreen film, firmware, English manual, assembly guide
 - **Source:** [github.com/bi4wmslabs/Multilayout-ESP-Wordclock-ZH](https://github.com/bi4wmslabs/Multilayout-ESP-Wordclock-ZH)
 
-## 03 — USB DAQ
+## 03 — USB DAQ (OASIS-ERIS based)
 
 ![8-channel IEPE data acquisition board](/assets/img/oasis-daq-rotated.jpg)
 
-A precision multi-channel data acquisition platform combining high-resolution
-ADCs, FPGA-side acquisition logic, sensor interfaces, and host software.
+This board is a hardware revision of the open **OASIS-ERIS** 8-channel IEPE DAQ.
+The firmware and host software remain compatible with the original project.
+Compared with the reference design, this revision adds input/interface
+protection and replaces the power-supply regulator with a more cost-effective
+part.
+
+For the original architecture, specifications, validation results, and design
+rationale, please refer to the official OASIS documentation:
+
+- [OASIS-ERIS hardware — KiCad design files](https://gitlab.com/oasis-acquisition/oasis-eris-hardware)
+- [OASIS project group — firmware, GUI/TUI, API, quickstart](https://gitlab.com/oasis-acquisition)
+- [ERIS design paper](https://arxiv.org/abs/2607.22061)
 
 - **Use cases:** vibration analysis, acoustics, sensor research, lab instrumentation
 - **Focus:** sampling rate, noise floor, dynamic range, clock accuracy, drivers
