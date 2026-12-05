@@ -25,7 +25,7 @@ series_total: 4
 <p><strong>Official references:</strong> <a href="https://gitlab.com/oasis-acquisition/oasis-eris-hardware" rel="noopener">ERIS hardware (KiCad)</a> · <a href="https://gitlab.com/oasis-acquisition" rel="noopener">OASIS project group</a> · <a href="https://arxiv.org/abs/2607.22061" rel="noopener">ERIS design paper</a></p>
 </div>
 
-> This is Part 1 of the "OASIS-ERIS Eight-Channel IEPE Acquisition Board" series. These three posts document the complete journey of an acquisition board, from topic selection and board revisions to prototyping and debugging. This post covers the project's origins and the ideas behind the modified build; the second covers what happened while finding someone to assemble the board; and the third is the debugging log after getting the boards in hand.
+> This is Part 1 of the "OASIS-ERIS Eight-Channel IEPE Acquisition Board" series. These four posts document the complete journey of an acquisition board, from topic selection and board revisions to prototyping, debugging, and final verification. This post covers the project's origins and the ideas behind the modified build; the second covers what happened while finding someone to assemble the board; the third is the bring-up and debugging log; and the fourth records the connection verification.
 
 Recently I came across an open-source acquisition system project called **OASIS**.
 

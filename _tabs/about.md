@@ -1,7 +1,7 @@
 ---
 title: About
 icon: fas fa-user
-order: 8
+order: 4
 ---
 
 # About bi4wms Labs

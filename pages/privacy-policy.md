@@ -1,10 +1,8 @@
 ---
+layout: page
 title: Privacy Policy
-order: 10
-icon: fas fa-user-shield
 permalink: /privacy-policy/
 ---
-
 **Last Updated: April 16, 2026**
 
 BI4WMS Tech (referred to as “we,” “us,” or “our”) respects your privacy. This Privacy Policy applies to the website [https://bi4wms.github.io](https://bi4wms.github.io) and all its subpages (collectively, the “Website”). This is a static GitHub Pages site that provides technical blog posts, guides, and projects focused on ESP32, PCB Design, Sensors, and hardware development.

@@ -1,9 +1,8 @@
 ---
+layout: page
 title: Open Hardware
-icon: fab fa-github
-order: 4
+permalink: /open-hardware/
 ---
-
 # Open hardware projects
 
 Source files, firmware, and design notes are published so other engineers can

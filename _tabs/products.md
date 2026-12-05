@@ -110,3 +110,6 @@ and are not granted by it.
 Sales channels are being prepared. For samples, bulk pricing, or custom
 assembly, use the [contact page](/contact/) with a short description of the
 quantity and application.
+
+Source files and license terms for the open-source projects behind these
+products are listed on the [Open Hardware](/open-hardware/) page.

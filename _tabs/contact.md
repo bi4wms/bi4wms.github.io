@@ -1,7 +1,7 @@
 ---
 title: Contact
 icon: fas fa-paper-plane
-order: 9
+order: 5
 ---
 
 # Contact
@@ -63,3 +63,5 @@ Subject: Engineering project inquiry — [short project name]
 - Product support during warranty is separate from custom engineering work.
 - For general questions about ESP32, PCB design, sensors, or hardware
   development, a short message is fine — no template required.
+
+Site information: [Open Hardware](/open-hardware/) · [Privacy Policy](/privacy-policy/)
