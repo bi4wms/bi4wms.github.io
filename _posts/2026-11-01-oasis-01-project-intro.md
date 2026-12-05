@@ -1,6 +1,5 @@
 ---
 title: "OASIS-ERIS 8-Channel IEPE DAQ - Part 1: Project Overview"
-title_zh: "OASIS-ERIS 八通道 IEPE 采集器 · 01 项目介绍"
 date: 2026-11-01 20:00:00 +0800
 description: "Why rebuild an open-source IEPE acquisition board: the TUM original, the licence combination, the gaps for real deployments, and the first hand-soldering attempt."
 categories: [Projects, OASIS-ERIS]
@@ -10,16 +9,10 @@ toc: true
 comments: true
 image: /assets/img/oasis-eris/01-board-compare.jpeg
 permalink: /posts/oasis-01-project-intro/
-series: "OASIS-8通道IEPE采集器复刻与改进"
+series: "OASIS-ERIS 8-Channel IEPE DAQ - Replication and Improvement"
 series_no: 1
 series_total: 4
 ---
-
-<span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 01 项目介绍" hidden></span>
-
-<div class="bi-lang-en" markdown="1">
-
-<span class="bi-lang-mark" data-lang="en" hidden></span>
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-ERIS 8-Channel IEPE DAQ · Replication &amp; Improvement</p>
@@ -76,71 +69,8 @@ So I'm planning to start over—the next version has to get the ESP32-S3 chip so
 
 *To be continued in the next part.*
 
-</div>
-
-<div class="bi-lang-zh" markdown="1">
-
-<span class="bi-lang-mark" data-lang="zh" hidden></span>
-
-<div class="bi-series">
-  <p class="bi-series-name">OASIS-8通道IEPE采集器复刻与改进</p>
-  <p class="bi-series-nav">第 1 篇 / 共 4 篇 · <a href="/tags/oasis/">系列目录</a> · <a href="/products/">项目页</a> · <a href="/posts/oasis-02-revb-preparation/">下一篇 →</a></p>
-</div>
-
-
-
-<div class="bi-official-links">
-<p><strong>官方资料：</strong> <a href="https://gitlab.com/oasis-acquisition/oasis-eris-hardware" rel="noopener">ERIS 硬件 KiCad 文件</a> · <a href="https://gitlab.com/oasis-acquisition" rel="noopener">OASIS 项目组</a> · <a href="https://arxiv.org/abs/2607.22061" rel="noopener">ERIS 设计论文</a></p>
-</div>
-
-> 这是「OASIS-ERIS 八通道 IEPE 采集器」系列的第 1 篇。三篇记录一块采集板从选题、改版、打样到调试的完整过程：本篇讲项目缘起和改造思路，第二篇讲找人贴片过程中发生的一些事，第三篇是拿到板子之后的调试记录。
-
-最近看到一个开源的采集系统项目，叫 **OASIS**。
-
-OASIS 的全称是 *Open Acquisition System for IEPE Sensors*，即「面向 IEPE 传感器的开源采集系统」。它由慕尼黑工业大学（TUM）应用力学教研室（D. J. Rixen 团队，论文一作 Oliver M. Zobel）开发，代码与设计文件托管在 GitLab（gitlab.com/oasis-acquisition）。硬件采用 CC-BY 4.0 许可，软件采用 MIT 许可——这两个许可证组合很关键：硬件可以署名后商用改造，软件可以闭源集成，给二次开发留了很大的空间。
-
-它的出发点很明确：商用模态测试 DAQ 价格昂贵，师生只能共用有限的通道。而在教学场景（几十人同时做实验）或者高风险场景（无人机、赛车、可能损坏硬件的试验台）里，低成本、可随意复制的采集板反而更有价值——坏了不心疼，学生可以人手一块。
-
-采集器连接的是 IEPE 接口的振动、声音等传感器，采集设备的振动或异响原始数据，保存下来或者实时传输到平台做分析。我本身的工作就是做相关监控系统硬件的，所以看到这个项目时，很自然地冒出了一些优化的想法。
-
-## 原项目不足
-
-项目硬件主要偏向实验研究。如果面向实际工业或者商业应用，可靠性、稳定性和硬件设计还有优化空间。这不是说它做得不好——它的定位本来就是研究工具，只是和我想用的场景不完全重合。
-
-## 优化方向
-
-针对原项目，我主要想做两件事：
-
-**一是优化硬件设计。** 调整电源和参考电压芯片的设计，改用更常用的芯片，增加接口保护等等。研究项目常用一些特定器件，量产和维修时不好买；改成通用料，后续维护会轻松很多。
-
-**二是把软件做得更好用。** 官方的软件使用起来不方便，安装比较繁琐。我利用 AI 协助生成了可执行文件，用户可以直接双击运行，不用再配 Python 环境。这部分已经有阶段性成果，后面会单独写一篇。
-
-## 项目当前状态
-
-当前第一版硬件设计基本完成，计划先做 2–3 片，PCBA 调试。后面会考虑 3D 打印外壳设计制作。
-
-下图左边是调整修改后的版本，右边是官方的 OASIS-ERIS。可以看到整体布局一脉相承，但电源、参考和接口部分都做了改动，丝印也换成了自己的标识。
-
-![左为优化版，右为官方 OASIS-ERIS](/assets/img/oasis-eris/01-board-compare.jpeg)
-
-第一版电路板到手后，我先贴了阻容，准备自己焊接芯片等大元器件。
-
-![第一版电路板，贴片阻容完成](/assets/img/oasis-eris/01-first-pcb.jpeg)
-
-结果 ESP32-S3 芯片焊接遇到了麻烦，芯片和 PCB 直接都焊废了。
-
-![ESP32-S3 手工焊接失败](/assets/img/oasis-eris/01-esp32-fail.jpeg)
-
-手工焊接 QFN 封装的 ESP32-S3 确实有难度——焊盘在芯片底部，没有热风枪和钢网很难保证每个焊点都可靠。这一步的教训是：要么上钢网和热风枪，要么直接交给贴片厂。
-
-所以准备重新来，下一版必须把 ESP32-S3 这个芯片焊接好。手工焊接有困难，那就找专业贴片。
-
-*未完，见下篇。*
-
-</div>
-
 ---
 
 > Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/oasis-01-project-intro/). Migrated to bi4wms Labs with attribution.
 
-{% include oasis-octet-i18n.html %}
+{% include series-note-styles.html %}

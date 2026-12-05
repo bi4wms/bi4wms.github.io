@@ -1,6 +1,5 @@
 ---
 title: "OASIS-ERIS 8-Channel IEPE DAQ - Part 2: Preparing Revision B"
-title_zh: "OASIS-ERIS 八通道 IEPE 采集器 · 02 第二版准备中"
 date: 2026-11-18 20:00:00 +0800
 description: "A JLCPCB sponsorship, a reply from the original author, two budget cuts, a footprint mismatch, and an AD7606C-18 sample - the story behind revision B."
 categories: [Projects, OASIS-ERIS]
@@ -10,16 +9,10 @@ toc: true
 comments: true
 image: /assets/img/oasis-eris/02-revb-3d.png
 permalink: /posts/oasis-02-revb-preparation/
-series: "OASIS-8通道IEPE采集器复刻与改进"
+series: "OASIS-ERIS 8-Channel IEPE DAQ - Replication and Improvement"
 series_no: 2
 series_total: 4
 ---
-
-<span data-zh-title="OASIS-ERIS 八通道 IEPE 采集器 · 02 第二版准备中" hidden></span>
-
-<div class="bi-lang-en" markdown="1">
-
-<span class="bi-lang-mark" data-lang="en" hidden></span>
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-ERIS 8-Channel IEPE DAQ · Replication &amp; Improvement</p>
@@ -111,106 +104,8 @@ This board was prototyped and assembled with support from JLCPCB. If you also wa
 
 *To be continued in the next part.*
 
-</div>
-
-<div class="bi-lang-zh" markdown="1">
-
-<span class="bi-lang-mark" data-lang="zh" hidden></span>
-
-<div class="bi-series">
-  <p class="bi-series-name">OASIS-8通道IEPE采集器复刻与改进</p>
-  <p class="bi-series-nav">第 2 篇 / 共 4 篇 · <a href="/posts/oasis-01-project-intro/">← 上一篇</a> · <a href="/tags/oasis/">系列目录</a> · <a href="/products/">项目页</a> · <a href="/posts/oasis-03-bring-up-debugging/">下一篇 →</a></p>
-</div>
-
-> 这是系列的第 2 篇。上一篇讲了这个项目的缘起和改造思路，结尾停在 ESP32-S3 手工焊接翻车。这一篇讲第二版准备过程中遇到的一些人和事——有赞助，有跨国邮件，也有预算的无奈。
-
-上一篇简单介绍了 OASIS 这个开源的 8 通道采集器（见 [01 项目介绍](/posts/oasis-01-project-intro/)）。然后发现 ESP32 很难焊接，于是决定这次直接找贴片厂。
-
-事情就是在这里开始变得有意思的。
-
-## 嘉立创找上门
-
-正好嘉立创联系到我，说可以赞助，最高单次支持 140 美金的支付优惠券。
-
-这个时机堪称完美——我正发愁焊接的问题，钱就从天上掉下来了。果断联系，说明项目情况，上传生产资料。顺便做了一件事：把 OASIS 的相关丝印 logo 去掉。因为这一版是我的二次创作，修改设计了，名字也改成 **8Ch-IEPE-DAQ-revB**。
-
-![revB 3D 效果图，丝印改为 8Ch-IEPE-DAQ-revB](/assets/img/oasis-eris/02-revb-3d.png)
-
-## 给原作者写了封信
-
-然后还顺带联系了下 OASIS 作者。毕竟是站在人家的开源设计上改造，打个招呼是基本礼貌，也想听听他的看法。
-
-很快收到了回信，是 Oliver Maximilian Zobel 本人。邮件经过翻译，大意是：
-
-> 尊敬的 BI4WMS：
-> 很高兴听到您觉得我们的开源硬件项目有用。我们目前没有大规模生产计划，只应客户要求生产一两块电路板。不过，我很期待您对我们电路板的改造。请随时与我保持联系。
-
-![OASIS 作者 Oliver Zobel 的回信](/assets/img/oasis-eris/02-author-reply.png)
-
-开源项目作者能这样回应，挺暖的。没有说"别碰我的设计"，而是"期待你的改造"——这就是开源社区最好的样子。
-
-## 两个现实问题：钱
-
-理想很丰满，140 美金的优惠券看着不少，但贴片清单一拉出来，两个问题立刻冒出来。
-
-**第一个：ADC7606C-18 太贵了。** 贴上这个芯片直接就超过 140 美金了。没办法，贴片时只能删掉这个芯片，然后另想办法。
-
-**第二个：WS2812 灯的问题。** 这个灯只有标准双面贴片才能使用，而如果使用标准双面贴，即使去掉 ADC7606C-18 也超出 140 美金了。这个灯也删掉，不影响整体功能。
-
-做硬件就是这样，预算是硬约束。不是不想贴，是钱不够。删掉的都是可以后补的，板子先跑起来再说。
-
-## 嘉立创的确认邮件
-
-嘉立创生产贴片挺负责，会邮件确认工程问题。收到的是这样一封英文邮件：
-
-> Hi there,
-> Sorry to bother you, but there are some things that we want to confirm with you about your SMT order before proceeding.
-> As shown below, seems the packages of the parts (ls1) cannot match the corresponding pads on the PCB board, so we are unable to assemble them.
-> For this case there are 3 options for your choose as follows:
-> A- we enable the replace part button for you that you can re-select the corrected part
-> B- we leave this parts unpopulated and refund cost of the mismatch parts back to you to proceed and can't ship the unsoldered parts with PCB due to the customs clearance issue,
-> C- cancel this PCB order and SMT order to place new order
-> Pls consider and advise which case suits you, A or B or C?
-> Your early reply will be highly appreciated, thank you so much!
-> Best regards
-> Doris
-
-![嘉立创邮件中标注的封装不匹配位置（3D 视图）](/assets/img/oasis-eris/02-buzzer-footprint.png)
-
-翻译过来就是：某个元件的封装和 PCB 焊盘对不上，没法贴，给你三个选择——A 重新选料，B 不贴这个件并退款，C 取消订单重下。
-
-## 一个都没选
-
-电路板上的蜂鸣器实物偏大，嘉立创给了 3 种解决方案，不过我一个都没选，直接要求他们帮手工处理下 ^-^。
-
-有些问题，工程方案解决不了，手工反而更直接。
-
-## ADC 的着落
-
-ADC7606C-18 这个芯片也太贵了，300 多。想办法从 ADI 申请了样片，ADI 也只给了一片——确实太贵重，能拿到一片已经很够意思了。
-
-![ADI 寄来的 AD7606C-18 样片（防静电袋）](/assets/img/oasis-eris/02-adi-sample.png)
-
-芯片到手，焊接的事后面再说。
-
-## 板子出发了
-
-收到电路板生产贴片好寄出的邮件提示了。
-
-![JLCPCB 发货通知邮件](/assets/img/oasis-eris/02-jlcpcb-ship.png)
-
-坐等电路板调试。
-
-## 打样支持
-
-这块板子的打样与贴片由 JLCPCB 嘉立创提供支持。如果你也想给自己的项目打样，可以通过这个链接注册 JLCPCB 并下单：[https://jlcpcb.com/hk?from=BI4WMS](https://jlcpcb.com/hk?from=BI4WMS)。
-
-*未完，见下篇。*
-
-</div>
-
 ---
 
 > Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/oasis-02-revb-preparation/). Migrated to bi4wms Labs with attribution.
 
-{% include oasis-octet-i18n.html %}
+{% include series-note-styles.html %}
