@@ -1,0 +1,129 @@
+{% comment %}
+Compact EN / 中文 switch for the migrated OASIS-ERIS and OCTET series posts.
+Keep the original bilingual blocks readable on the Chirpy theme without
+requiring a theme-level layout override.
+{% endcomment %}
+
+<style>
+  .bi-lang-en,
+  .bi-lang-zh { margin: 0 0 1.5rem; }
+  .bi-lang-zh { display: none; }
+  html[data-bi-lang="zh"] .bi-lang-en { display: none; }
+  html[data-bi-lang="zh"] .bi-lang-zh { display: block; }
+  .bi-lang-mark,
+  [data-zh-title] { display: none !important; }
+
+  .bi-series {
+    margin: 0 0 1.6rem;
+    padding: .8rem 1rem;
+    border-left: 3px solid #4f6ef7;
+    border-radius: 0 .5rem .5rem 0;
+    background: rgba(79, 110, 247, .07);
+  }
+  .bi-series p { margin: 0; }
+  .bi-series-name { font-weight: 700; }
+  .bi-series-nav { margin-top: .3rem !important; font-size: .8rem; opacity: .82; }
+  .bi-series-nav a { text-decoration: underline; text-underline-offset: 2px; }
+
+  .bi-official-links {
+    margin: 0 0 1.5rem;
+    padding: .65rem .9rem;
+    border: 1px solid rgba(128, 128, 128, .32);
+    border-radius: .5rem;
+    font-size: .86rem;
+  }
+  .bi-official-links p { margin: 0; }
+
+  .bi-lang-switch {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    z-index: 9999;
+    display: inline-flex;
+    align-items: center;
+    gap: .25rem;
+    padding: .3rem .65rem;
+    border: 1px solid rgba(128, 128, 128, .35);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, .92);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .12);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .05em;
+    line-height: 1;
+    user-select: none;
+  }
+  .bi-lang-switch button {
+    margin: 0;
+    padding: .12rem .28rem;
+    border: 0;
+    background: none;
+    color: #7b8794;
+    font: inherit;
+    cursor: pointer;
+  }
+  .bi-lang-switch button:hover,
+  .bi-lang-switch button.is-on { color: #4f6ef7; }
+  .bi-lang-switch .bi-ls-sep { color: rgba(128, 128, 128, .45); }
+  @media (prefers-color-scheme: dark) {
+    .bi-lang-switch { background: rgba(20, 26, 35, .94); }
+  }
+  @media (max-width: 480px) {
+    .bi-lang-switch { right: 12px; bottom: 12px; }
+  }
+  @media print {
+    .bi-lang-switch { display: none !important; }
+  }
+</style>
+
+<script>
+(function () {
+  var KEY = "bi4wms-lang";
+  var root = document.documentElement;
+
+  function setLang(lang) {
+    lang = lang === "zh" ? "zh" : "en";
+    root.setAttribute("data-bi-lang", lang);
+    root.setAttribute("lang", lang === "zh" ? "zh-CN" : "en");
+    try { localStorage.setItem(KEY, lang); } catch (e) {}
+    var buttons = document.querySelectorAll(".bi-lang-switch button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].classList.toggle(
+        "is-on",
+        buttons[i].getAttribute("data-set") === lang
+      );
+    }
+  }
+
+  function init() {
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved !== "zh" && saved !== "en") {
+      saved = (navigator.language || "").toLowerCase().indexOf("zh") === 0 ? "zh" : "en";
+    }
+    setLang(saved);
+
+    if (!document.getElementById("bi-lang-switch")) {
+      var wrap = document.createElement("div");
+      wrap.id = "bi-lang-switch";
+      wrap.className = "bi-lang-switch";
+      wrap.setAttribute("aria-label", "Language switch");
+      wrap.innerHTML =
+        '<button type="button" data-set="en">EN</button>' +
+        '<span class="bi-ls-sep">|</span>' +
+        '<button type="button" data-set="zh">中文</button>';
+      document.body.appendChild(wrap);
+      wrap.addEventListener("click", function (e) {
+        var b = e.target.closest ? e.target.closest("[data-set]") : null;
+        if (b) setLang(b.getAttribute("data-set"));
+      });
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>

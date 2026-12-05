@@ -34,6 +34,11 @@ design works — not just a translation of a datasheet.
 8. Open-source files
 9. Lessons learned
 
+## Featured series
+
+- [OASIS-ERIS IEPE DAQ](/tags/oasis/) — open hardware replication, revision B, bring-up and verification.
+- [OCTET DAQ001](/tags/octet/) — eight-channel IEPE acquisition, firmware debugging, protocol and documentation.
+
 ## Browse
 
 Use the [categories](/categories/) and [tags](/tags/) pages, or the
