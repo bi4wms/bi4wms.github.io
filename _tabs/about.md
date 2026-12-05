@@ -1,29 +1,48 @@
 ---
-# the default layout is 'page'
+title: About
 icon: fas fa-user
-order: 5
+order: 8
 ---
 
+# About bi4wms Labs
 
-**BI4WMS Labs** is a personal technical blog focused on embedded systems and hardware development.
+bi4wms Labs is an independent open hardware engineering studio. We design
+electronic products, publish the design work, and help other teams turn ideas
+into reliable hardware.
 
-Main topics include:
-- ESP32 series development and applications
-- PCB design using KiCad
-- Sensors principles and practical projects
-- Low-power design, debugging techniques, and useful tutorials
+The studio is built around three connected activities:
 
-The goal is to provide clear, hands-on articles that help hardware enthusiasts and developers get started quickly.
+- **Open hardware products** — small-batch PCBA, DIY kits, and instruments that
+  can be bought, modified, and improved.
+- **Hardware engineering services** — circuit review, PCB design, FPGA and DAQ
+  systems, analog frontends, and production support.
+- **Engineering content** — detailed articles with calculations, measurements,
+  design decisions, and open files.
 
-Thank you for reading and supporting the blog!
+## Engineering background
 
-Feel free to reach out using any of the following methods:
+More than 20 years of hardware design and systems engineering experience,
+covering:
 
-- **AboutMe**: [AboutMe](https://github.com/bi4wms/AboutMe)
-- **Email**: (bi4wms@gmail.com)
-- **GitHub Issues**: https://github.com/bi4wms/bi4wms.github.io/issues
-- **X (Twitter)**: [@WmsBi469558](https://twitter.com/WmsBi469558)
+- STM32 and ESP32 embedded hardware
+- FPGA systems and high-speed data acquisition
+- ADCs, DAQ, and signal conditioning
+- Analog frontends and low-noise circuits
+- IEPE sensor interfaces and vibration measurement
+- KiCad, Altium, and PCB layout
+- China-based manufacturing supply chain and DFM
+- Taking prototypes into small-batch production
 
-If you have questions about ESP32, PCB design, sensors, hardware development, or would like to collaborate, just drop a message.
+## How we work
 
-I usually reply within 1–2 days.
+We prefer practical engineering over documentation for its own sake. A project
+is evaluated by three questions: does it solve a real engineering problem, can
+it help other engineers, and can it support a sustainable product or service?
+
+Design files can be open. Engineering judgment, tested hardware, reliable
+delivery, production capability, and support remain valuable work.
+
+## Contact
+
+Project inquiries, sample requests, and collaboration:
+[contact page](/contact/) or bi4wms@gmail.com.

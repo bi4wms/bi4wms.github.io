@@ -1,11 +1,235 @@
 ---
-layout: home
-# Index page
+layout: page
+title: Home
+permalink: /
+toc: false
+comments: false
 ---
-<head>
-    <meta charset="UTF-8">
-    <title>bi4wms</title>
 
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9388766068727097"
-        crossorigin="anonymous"></script>
-</head>
+<style>
+.bw-hero {
+  padding: 2.6rem 1.6rem;
+  border: 1px solid rgba(128,128,128,.25);
+  border-radius: 14px;
+  background: rgba(128,128,128,.06);
+  margin-bottom: 2.2rem;
+}
+.bw-hero-wrap {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  gap: 1.8rem;
+  align-items: center;
+}
+@media (max-width: 820px) {
+  .bw-hero-wrap { grid-template-columns: 1fr; }
+}
+.bw-hero-figure { margin: 0; }
+.bw-hero-figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+  border: 1px solid rgba(128,128,128,.3);
+  display: block;
+}
+.bw-hero-figure figcaption {
+  font-size: .74rem;
+  opacity: .68;
+  margin-top: .55rem;
+  line-height: 1.5;
+}
+.bw-eyebrow {
+  font-size: .78rem;
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  opacity: .72;
+  margin-bottom: .9rem;
+}
+.bw-hero h1 {
+  font-size: 2rem;
+  line-height: 1.22;
+  font-weight: 600;
+  margin: 0 0 .9rem;
+}
+.bw-hero p {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  max-width: 44rem;
+  margin-bottom: 1.4rem;
+}
+.bw-actions a {
+  display: inline-block;
+  margin: 0 .5rem .5rem 0;
+  padding: .55rem 1.05rem;
+  border-radius: 8px;
+  border: 1px solid rgba(128,128,128,.4);
+  text-decoration: none;
+  font-weight: 500;
+}
+.bw-actions a.primary {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: #fff;
+}
+.bw-section { margin: 2.4rem 0; }
+.bw-section h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+.bw-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 1rem;
+}
+.bw-card {
+  border: 1px solid rgba(128,128,128,.25);
+  border-radius: 12px;
+  padding: 1.15rem 1.2rem;
+  background: rgba(128,128,128,.04);
+}
+.bw-card h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 .45rem;
+}
+.bw-card p {
+  font-size: .9rem;
+  line-height: 1.6;
+  margin: 0 0 .7rem;
+  opacity: .86;
+}
+.bw-card a { font-weight: 500; }
+.bw-product-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 8px;
+  border: 1px solid rgba(128,128,128,.22);
+  margin-bottom: .85rem;
+  display: block;
+  background: rgba(128,128,128,.05);
+}
+.bw-price {
+  display: inline-block;
+  font-size: .82rem;
+  padding: .15rem .55rem;
+  border: 1px solid rgba(128,128,128,.3);
+  border-radius: 999px;
+  margin-bottom: .6rem;
+}
+.bw-posts {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.bw-posts li {
+  padding: .75rem 0;
+  border-bottom: 1px solid rgba(128,128,128,.2);
+}
+.bw-posts time {
+  display: block;
+  font-size: .78rem;
+  opacity: .65;
+  margin-bottom: .25rem;
+}
+.bw-posts a { font-weight: 500; }
+.bw-note {
+  font-size: .85rem;
+  opacity: .72;
+  line-height: 1.6;
+  margin-top: 1rem;
+}
+</style>
+
+<div class="bw-hero">
+  <div class="bw-hero-wrap">
+    <div>
+      <div class="bw-eyebrow">bi4wms Labs · Independent hardware engineering</div>
+      <h1>Engineering Open Hardware.<br>Making It Useful.</h1>
+      <p>
+        Open hardware products, professional engineering services, and detailed
+        design notes for makers, embedded engineers, research teams, and small
+        hardware companies. From concept and schematic to PCB, prototype, and
+        production.
+      </p>
+      <div class="bw-actions">
+        <a class="primary" href="{{ '/products/' | relative_url }}">Explore products</a>
+        <a href="{{ '/services/' | relative_url }}">Engineering services</a>
+        <a href="https://github.com/bi4wmslabs" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <figure class="bw-hero-figure">
+      <img src="{{ '/assets/img/scope.jpg' | relative_url }}" alt="Multi-Scope STM32 instrument prototype on a workbench">
+      <figcaption>From bench prototype to production hardware — STM32 instrumentation, motor control, and DAQ.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="bw-section">
+  <h2>What we do</h2>
+  <div class="bw-grid">
+    <div class="bw-card">
+      <h3>Open hardware products</h3>
+      <p>PCBA, DIY kits, and finished modules with open design files, firmware, and real test data.</p>
+      <a href="{{ '/products/' | relative_url }}">Products →</a>
+    </div>
+    <div class="bw-card">
+      <h3>Engineering services</h3>
+      <p>Circuit review, PCB design, FPGA &amp; DAQ, analog frontends, and DFM support for real products.</p>
+      <a href="{{ '/services/' | relative_url }}">Services →</a>
+    </div>
+    <div class="bw-card">
+      <h3>Engineering content</h3>
+      <p>Design decisions, measurements, failure analysis, and open-source development logs.</p>
+      <a href="{{ '/blog/' | relative_url }}">Notes →</a>
+    </div>
+  </div>
+</div>
+
+<div class="bw-section">
+  <h2>Featured products</h2>
+  <div class="bw-grid">
+    <div class="bw-card">
+      <img class="bw-product-image" src="{{ '/assets/img/simplefoc-crop.jpg' | relative_url }}" alt="SimpleFOC tail-mounted motor controller PCBA">
+      <h3>SimpleFOC Controller</h3>
+      <span class="bw-price">$39–89</span>
+      <p>Motor control development platform with sensor support, firmware examples, and test documentation.</p>
+      <a href="{{ '/products/' | relative_url }}">Details →</a>
+    </div>
+    <div class="bw-card">
+      <img class="bw-product-image" src="{{ '/assets/img/oasis-daq-rotated.jpg' | relative_url }}" alt="8-channel IEPE data acquisition board under test">
+      <h3>USB DAQ</h3>
+      <span class="bw-price">$199–499</span>
+      <p>Multi-channel precision data acquisition for research, acoustics, vibration, and industrial R&amp;D.</p>
+      <a href="{{ '/products/' | relative_url }}">Details →</a>
+    </div>
+    <div class="bw-card">
+      <img class="bw-product-image" src="{{ '/assets/img/wordclock-crop.jpg' | relative_url }}" alt="English-layout word clock showing illuminated time">
+      <h3>Word Clock</h3>
+      <span class="bw-price">$69–129</span>
+      <p>A clean, customizable DIY and gift-grade clock with an English display and documented build process.</p>
+      <a href="{{ '/products/' | relative_url }}">Details →</a>
+    </div>
+  </div>
+  <p class="bw-note">Hardware photographs are from the bi4wmslabs project archive.</p>
+</div>
+
+<div class="bw-section">
+  <h2>Latest engineering notes</h2>
+  <ul class="bw-posts">
+    {% for post in site.posts limit: 6 %}
+    <li>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%b %d, %Y' }}</time>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    </li>
+    {% endfor %}
+  </ul>
+  <p class="bw-note">
+    Every project on this site is evaluated against three questions: does it solve
+    a real engineering problem, can it help other engineers, and can it support a
+    sustainable product or service business?
+  </p>
+</div>
