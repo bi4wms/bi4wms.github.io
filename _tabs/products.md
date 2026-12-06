@@ -6,7 +6,7 @@ order: 1
 
 # Open hardware products
 
-bi4wms Labs designs and sells small batches of hardware for engineers,
+BI4WMS LABS designs and sells small batches of hardware for engineers,
 researchers, and makers. Every product starts as a real engineering problem,
 is documented in the open, and is validated with measurements before it is
 offered for sale.

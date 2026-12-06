@@ -117,6 +117,6 @@ Measured after the changes:
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-05-protocol-and-product/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-05-protocol-and-product/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

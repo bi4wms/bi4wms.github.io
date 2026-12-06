@@ -109,6 +109,6 @@ The more practical payoff was **integration cost**: with the document and a mini
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-07-protocol-spec/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-07-protocol-spec/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

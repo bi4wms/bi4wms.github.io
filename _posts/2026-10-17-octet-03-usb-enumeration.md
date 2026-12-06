@@ -86,6 +86,6 @@ The fix was to reorder the PHY's power-up and reset sequence to the host's timin
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-03-usb-enumeration/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-03-usb-enumeration/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

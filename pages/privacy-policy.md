@@ -89,7 +89,7 @@ If you have any questions about this Privacy Policy, please contact us:
 - Email: bi4wms@gmail.com
 - X (Twitter): @WmsBi469558
 
-**BI4WMS Labs**  
+**BI4WMS LABS**  
 Technical Blog  
 
 Thank you for trusting us with your privacy!

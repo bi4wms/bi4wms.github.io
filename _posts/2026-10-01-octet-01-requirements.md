@@ -104,6 +104,6 @@ Selection isn't about adding parts; often it's about daring to delete them. Ever
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-01-requirements/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-01-requirements/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

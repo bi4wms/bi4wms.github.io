@@ -97,6 +97,6 @@ With a 10 ms minimum interval, DI changes report at most every 10 ms. That resol
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-02-architecture/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-02-architecture/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

@@ -4,7 +4,7 @@ date: 2026-12-04 20:00:00 +0800
 categories: [Open Hardware]
 tags: [Engineering, Open Hardware, Products, Services]
 description: >-
-  A short public note on the direction of bi4wms Labs: open hardware products,
+  A short public note on the direction of BI4WMS LABS: open hardware products,
   engineering services, and practical technical content.
 ---
 
@@ -15,7 +15,7 @@ to customers, and to the engineers who build on it.
 
 ## The new direction
 
-bi4wms Labs is now organized around three connected activities:
+BI4WMS LABS is now organized around three connected activities:
 
 1. **Open hardware products** — small batches of PCBA, DIY kits, and
    instruments. Design files stay open; tested hardware is what you buy.

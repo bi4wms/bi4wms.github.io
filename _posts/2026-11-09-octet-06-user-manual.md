@@ -103,6 +103,6 @@ We also rewrote the LED table in the manual, matching every LED to the physical 
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-06-user-manual/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-06-user-manual/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

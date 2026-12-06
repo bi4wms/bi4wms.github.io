@@ -3,7 +3,7 @@ theme: jekyll-theme-chirpy
 lang: en
 timezone:
 
-title: bi4wms Labs
+title: BI4WMS LABS
 tagline: Independent Open Hardware Engineering
 description: >-
   Open hardware products, professional hardware engineering services, and
@@ -20,7 +20,7 @@ twitter:
   username: BI4WMS
 
 social:
-  name: bi4wms Labs
+  name: BI4WMS LABS
   email: bi4wms@gmail.com
   links:
     - https://github.com/bi4wmslabs

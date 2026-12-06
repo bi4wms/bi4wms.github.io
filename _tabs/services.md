@@ -8,7 +8,7 @@ order: 2
 
 ## From concept to production
 
-bi4wms Labs provides professional hardware engineering services for startups,
+BI4WMS LABS provides professional hardware engineering services for startups,
 independent developers, research teams, and small businesses.
 
 With over 20 years of practical hardware engineering experience, we help turn

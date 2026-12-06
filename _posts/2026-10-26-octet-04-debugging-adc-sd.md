@@ -86,6 +86,6 @@ None of them was a case of "the feature wasn't implemented"—all of them were c
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-04-debugging-adc-sd/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/octet-04-debugging-adc-sd/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

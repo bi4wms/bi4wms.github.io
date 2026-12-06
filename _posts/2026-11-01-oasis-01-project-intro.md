@@ -71,6 +71,6 @@ So I'm planning to start over—the next version has to get the ESP32-S3 chip so
 
 ---
 
-> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/oasis-01-project-intro/). Migrated to bi4wms Labs with attribution.
+> Originally published at [bi4wmslabs.github.io](https://bi4wmslabs.github.io/posts/oasis-01-project-intro/). Migrated to BI4WMS LABS with attribution.
 
 {% include series-note-styles.html %}

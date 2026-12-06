@@ -4,12 +4,13 @@ icon: fas fa-user
 order: 4
 ---
 
-# About bi4wms Labs
+# About BI4WMS LABS
 
-Hi, I'm **Wei Tang (BI4WMS)** — a **Hardware Systems Architect** with **20+ years
-of experience** in embedded systems, multi-layer/HDI PCB design, and taking
-electronics from prototype to volume manufacturing, including commercial lines
-with **10,000+ units shipped** and open-source hardware kits.
+**BI4WMS LABS** is a hardware engineering practice led by a **Hardware Systems
+Architect** with **20+ years of experience** in embedded systems, multi-layer/HDI
+PCB design, and taking electronics from prototype to volume manufacturing,
+including commercial lines with **10,000+ units shipped** and open-source
+hardware kits.
 
 ## What I Offer
 
