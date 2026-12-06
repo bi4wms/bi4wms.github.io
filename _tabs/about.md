@@ -6,43 +6,22 @@ order: 4
 
 # About bi4wms Labs
 
-bi4wms Labs is an independent open hardware engineering studio. We design
-electronic products, publish the design work, and help other teams turn ideas
-into reliable hardware.
+Hi, I'm **Wei Tang (BI4WMS)** — a **Hardware Systems Architect** with **20+ years
+of experience** in embedded systems, multi-layer/HDI PCB design, and taking
+electronics from prototype to volume manufacturing, including commercial lines
+with **10,000+ units shipped** and open-source hardware kits.
 
-The studio is built around three connected activities:
+## What I Offer
 
-- **Open hardware products** — small-batch PCBA, DIY kits, and instruments that
-  can be bought, modified, and improved.
-- **Hardware engineering services** — circuit review, PCB design, FPGA and DAQ
-  systems, analog frontends, and production support.
-- **Engineering content** — detailed articles with calculations, measurements,
-  design decisions, and open files.
+- **Turnkey Hardware & PCB Design:** system architecture, schematic capture,
+  multi-layer PCB layout (Altium/KiCad), and firmware bring-up (STM32, ESP32,
+  FPGA, motor control, wireless and industrial sensors).
+- **DFM & China Supply Chain Execution:** direct coordination with PCB fabs, SMT
+  assembly houses, and component suppliers in China for rapid prototyping,
+  pilot runs, hardware kits, and mass production.
 
-## Engineering background
+## Get in Touch
 
-More than 20 years of hardware design and systems engineering experience,
-covering:
-
-- STM32 and ESP32 embedded hardware
-- FPGA systems and high-speed data acquisition
-- ADCs, DAQ, and signal conditioning
-- Analog frontends and low-noise circuits
-- IEPE sensor interfaces and vibration measurement
-- KiCad, Altium, and PCB layout
-- China-based manufacturing supply chain and DFM
-- Taking prototypes into small-batch production
-
-## How we work
-
-We prefer practical engineering over documentation for its own sake. A project
-is evaluated by three questions: does it solve a real engineering problem, can
-it help other engineers, and can it support a sustainable product or service?
-
-Design files can be open. Engineering judgment, tested hardware, reliable
-delivery, production capability, and support remain valuable work.
-
-## Contact
-
-Project inquiries, sample requests, and collaboration:
-[contact page](/contact/) or bi4wms@gmail.com.
+Looking for hardware design support, PCB revisions, or manufacturing
+collaboration? Reach out via the [contact page](/contact/) to discuss your
+project.
