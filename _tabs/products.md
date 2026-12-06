@@ -1,10 +1,10 @@
 ---
 title: Products
+description: "Explore open hardware products from BI4WMS LABS, including IEPE data acquisition boards and compact engineering tools."
 icon: fas fa-microchip
 order: 1
 ---
 
-# Open hardware products
 
 BI4WMS LABS designs and sells small batches of hardware for engineers,
 researchers, and makers. Every product starts as a real engineering problem,

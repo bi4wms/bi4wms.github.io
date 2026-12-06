@@ -1,5 +1,6 @@
 ---
 title: LoRa Flood Sensor Development Series - Part 2 Schematic Design and Component Selection
+description: "Select components and design the schematic for an STM32G030 and SX1278 LoRa water leak detector."
 date: 2026-05-16 06:10:10 +0800
 categories: [Projects, Lora]
 tags: [Lora, Arduino, KiCad, STM32G030, iot]
@@ -9,7 +10,6 @@ comments: true
 image: /assets/img/lora-part2.png
 ---
 
-# LoRa Flood Sensor Development Series – Complete Schematic Design Guide
 
 
 Building a reliable, ultra-low-power water leak/immersion detector with LoRa connectivity? This project uses the **STM32G030K8T6** MCU and **SX1278** LoRa module for excellent Arduino compatibility, long-range transmission, and minimal power consumption.

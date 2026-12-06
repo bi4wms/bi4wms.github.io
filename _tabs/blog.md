@@ -1,10 +1,10 @@
 ---
 title: Technical Blog
+description: "Read engineering notes on DAQ design, PCB layout, firmware debugging, open hardware builds, and measurement workflows."
 icon: fas fa-book
 order: 3
 ---
 
-# Engineering notes
 
 Technical notes from the workbench: design decisions, measurements, circuit
 analysis, PCB layout experience, and open-source development logs.

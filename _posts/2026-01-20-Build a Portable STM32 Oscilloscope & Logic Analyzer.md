@@ -1,5 +1,6 @@
 ---
 title: How to Build a DIY STM32 Oscilloscope (Step-by-Step Guide)
+description: "Build a portable STM32-based oscilloscope and logic analyzer: hardware architecture, firmware, display options, and practical testing notes."
 date: 2026-01-20 10:10:10 +0800
 categories: [Projects, Oscilloscope]
 tags: [Oscilloscope, Logic Analyzer, Altium, STM32F103CBT6, 3D-printed]
@@ -9,7 +10,6 @@ comments: true
 image: /assets/img/scope.png
 ---
 
-# A Compact STM32-Based Multifunction Instrument (Oscilloscope + Logic Analyzer + More)
 
 [![Watch Demo Video](https://img.youtube.com/vi/id5blkNelKI/0.jpg)](https://youtube.com/shorts/id5blkNelKI?feature=share)
 <!-- jump to YouTube video -->

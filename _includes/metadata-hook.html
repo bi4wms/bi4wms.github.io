@@ -1,0 +1,4 @@
+{% assign seo_page_url = page.url | default: "" %}
+{% if seo_page_url == "/archives/" or seo_page_url == "/categories/" or seo_page_url == "/tags/" or seo_page_url contains "/tags/" or seo_page_url contains "/categories/" %}
+<meta name="robots" content="noindex, follow">
+{% endif %}

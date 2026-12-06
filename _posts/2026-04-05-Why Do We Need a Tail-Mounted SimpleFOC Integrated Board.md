@@ -1,5 +1,6 @@
 ---
 title: SimpleFOC Integrated Board from Zero to One - Part 1
+description: "Why build a tail-mounted SimpleFOC integrated board? Explore the mechanical constraints, motor control goals, and system architecture."
 date: 2026-04-05 10:10:10 +0800
 categories: [Projects, Simplefoc]
 tags: [Simplefoc, Arduino, Altium, STM32F103CBT6, Blushless motor]

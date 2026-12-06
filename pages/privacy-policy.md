@@ -1,6 +1,7 @@
 ---
 layout: page
 title: Privacy Policy
+description: "Read how BI4WMS LABS handles analytics, contact information, cookies, and data on this engineering website."
 permalink: /privacy-policy/
 ---
 **Last Updated: April 16, 2026**

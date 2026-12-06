@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Open Hardware
+description: "Learn how BI4WMS LABS publishes open hardware source files, firmware, and design notes for study, modification, and reuse."
 permalink: /open-hardware/
 ---
-# Open hardware projects
 
 Source files, firmware, and design notes are published so other engineers can
 study, modify, build, and improve the designs. Hardware products and

@@ -1,10 +1,10 @@
 ---
 title: Engineering Services
+description: "Explore hardware engineering services: system architecture, schematic and PCB design, firmware bring-up, DFM, and China supply chain execution."
 icon: fas fa-toolbox
 order: 2
 ---
 
-# Hardware Engineering Services
 
 ## From concept to production
 

@@ -4,7 +4,6 @@ icon: fas fa-paper-plane
 order: 5
 ---
 
-# Contact
 
 For engineering projects, product samples, custom assembly, or collaboration,
 send a short project brief. Please include enough information for a first

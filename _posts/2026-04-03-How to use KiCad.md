@@ -1,5 +1,6 @@
 ---
 title: "KiCad Tutorial 2026: Design Schematics, Build PCBs, and Generate Gerber Files Like a Pro"
+description: "A complete KiCad workflow from schematic capture and PCB layout to Gerber generation for manufacturing."
 date: 2026-04-03 10:40:10 +0800
 categories: [Tutorial, KiCad]
 tags: [KiCad, Pcb-design, Schematic, Gerber]
@@ -9,7 +10,6 @@ comments: true
 image: /assets/img/kicad.png
 ---
 
-# KiCad Circuit Design Software Usage Guide
 
 ## Part 1: Schematic Design
 

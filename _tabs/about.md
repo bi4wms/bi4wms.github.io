@@ -1,10 +1,10 @@
 ---
 title: About
+description: "Meet BI4WMS LABS: a hardware systems architect with 20+ years in embedded design, PCB layout, DFM, and volume manufacturing."
 icon: fas fa-user
 order: 4
 ---
 
-# About BI4WMS LABS
 
 **BI4WMS LABS** is a hardware engineering practice led by a **Hardware Systems
 Architect** with **20+ years of experience** in embedded systems, multi-layer/HDI

@@ -1,5 +1,6 @@
 ---
 title: SimpleFOC Integrated Board from Zero to One - Part 4
+description: "Read the SimpleFOC firmware, interpret the control code, and add a heartbeat indicator for debugging."
 date: 2026-05-04 16:10:10 +0800
 categories: [Projects, Simplefoc]
 tags: [Simplefoc, Arduino, Altium, STM32F103CBT6, Motor]

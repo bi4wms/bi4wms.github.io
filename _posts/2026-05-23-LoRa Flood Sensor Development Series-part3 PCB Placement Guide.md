@@ -1,5 +1,6 @@
 ---
 title: LoRa Flood Sensor Development Series - Part 3 PCB Placement Guide
+description: "Plan PCB placement for a LoRa water immersion sensor that fits an existing enclosure."
 date: 2026-05-23 06:10:10 +0800
 categories: [Projects, Lora]
 tags: [Lora, Arduino, KiCad, STM32G030, iot]
@@ -9,7 +10,6 @@ comments: true
 image: /assets/img/lora-part3.png
 ---
 
-# LoRa Flood Sensor Development Series – PCB Placement Guide
 
 ## Design Overview
 

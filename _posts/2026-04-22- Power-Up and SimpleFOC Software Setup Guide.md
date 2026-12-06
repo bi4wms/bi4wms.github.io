@@ -1,5 +1,6 @@
 ---
 title: SimpleFOC Integrated Board from Zero to One - Part 3
+description: "Power up the SimpleFOC board and set up the software, including initial checks and motor control configuration."
 date: 2026-04-22 6:10:10 +0800
 categories: [Projects, Simplefoc]
 tags: [Simplefoc, Arduino, Altium, STM32F103CBT6, Motor]
@@ -11,7 +12,6 @@ image: /assets/img/simplefoc-part3.png
 
 **SimpleFOC Integrated Board Hardware Practice: From Zero to One (3) – Power-Up and SimpleFOC Software Setup Guide**
 
-# BI4WMS FOC Driver Board - Power-Up and SimpleFOC Software Setup Guide
 
 ### Board Preparation
 
