@@ -1,6 +1,6 @@
 ---
 title: "Acoustic Emission Sensor Signal Chain Design"
-date: 2026-12-02 09:00:00 +0800
+date: 2026-12-07 09:00:00 +0800
 categories: [Projects, Acoustics]
 tags: [AE Sensor, IEPE, Analog, Filter, GI35, AD4004, AD7606]
 layout: post
@@ -12,7 +12,7 @@ description: >-
 image: https://bi4wmslabs.github.io/assets/images/acoustics/gi35-calibration.png
 ---
 
-Design note, 2026-12-02. The part is a GI35 acoustic emission sensor with a built-in 40 dB preamp, 40 kHz resonance, 15–70 kHz range. This write-up covers the datasheet readings, the two-wire feeding question, gain sizing against ADC choices, and the 20–60 kHz bandpass chain. The numbers here come from the datasheet, the calibration certificate and a design calculation — not from a bench measurement of my own board.
+Design note, 2026-12-07. The part is a GI35 acoustic emission sensor with a built-in 40 dB preamp, 40 kHz resonance, 15–70 kHz range. This write-up covers the datasheet readings, the two-wire feeding question, gain sizing against ADC choices, and the 20–60 kHz bandpass chain. The numbers here come from the datasheet, the calibration certificate and a design calculation — not from a bench measurement of my own board.
 
 ## 1. What the datasheet actually says
 
