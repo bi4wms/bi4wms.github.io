@@ -11,7 +11,7 @@ image: /assets/img/oasis-eris/03-box-blue.png
 permalink: /posts/oasis-03-bring-up-debugging/
 series: "OASIS-ERIS 8-Channel IEPE DAQ - Replication and Improvement"
 series_no: 3
-series_total: 4
+series_total: 6
 ---
 
 <div class="bi-series">

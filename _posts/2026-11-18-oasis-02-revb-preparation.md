@@ -11,7 +11,7 @@ image: /assets/img/oasis-eris/02-revb-3d.png
 permalink: /posts/oasis-02-revb-preparation/
 series: "OASIS-ERIS 8-Channel IEPE DAQ - Replication and Improvement"
 series_no: 2
-series_total: 4
+series_total: 6
 ---
 
 <div class="bi-series">

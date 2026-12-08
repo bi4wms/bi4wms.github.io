@@ -11,7 +11,7 @@ image: /assets/img/oasis-eris/01-board-compare.jpeg
 permalink: /posts/oasis-01-project-intro/
 series: "OASIS-ERIS 8-Channel IEPE DAQ - Replication and Improvement"
 series_no: 1
-series_total: 4
+series_total: 6
 ---
 
 <div class="bi-series">

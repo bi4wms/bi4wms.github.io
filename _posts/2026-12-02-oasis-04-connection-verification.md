@@ -11,7 +11,7 @@ image: /assets/img/oasis-eris/04-connect-info.png
 permalink: /posts/oasis-04-connection-verification/
 series: "OASIS-ERIS 8-Channel IEPE DAQ - Replication and Improvement"
 series_no: 4
-series_total: 4
+series_total: 6
 ---
 
 <div class="bi-series">
