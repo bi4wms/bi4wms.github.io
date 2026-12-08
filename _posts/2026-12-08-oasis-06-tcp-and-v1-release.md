@@ -16,7 +16,7 @@ series_total: 6
 
 <div class="bi-series">
   <p class="bi-series-name">OASIS-ERIS 8-Channel IEPE DAQ · Replication &amp; Improvement</p>
-  <p class="bi-series-nav">Part 6 of 6 · <a href="/posts/oasis-05-wifi-http-to-tcp/">← Previous</a> · <a href="/tags/oasis/">Series index</a> · <a href="/products/">Project page</a></p>
+  <p class="bi-series-nav">Part 6 of 6 · <a href="/posts/oasis-05-wifi-http-to-tcp/">← Previous</a> · <a href="/tags/oasis/">Series index</a> · <a href="/products/">Project page</a> · <a href="https://github.com/bi4wmslabs/BI4WMS-DAQ" target="_blank" rel="noopener">Source ↗</a></p>
 </div>
 
 > Part 5 stopped at a failed TCP acquisition: Wi-Fi worked and HTTP download worked, but over TCP the host could only send an acquisition command and still got `Acquisition failed`. This part closes that out completely — not with a patch, but by making TCP reuse the entire serial command handler, so the host behaves identically over Wi-Fi and over a USB cable. Then acquisition parameters, the host board photo, the manual, the delivery bundle and the factory image are all wrapped up as V1.0.
@@ -106,6 +106,8 @@ Figure 3. Previous host interface: serial mode, device info and acquisition conf
 Packaging hit one snag: the original build script aborted at "Building single-file exe" because PyInstaller writes INFO lines to stderr and PowerShell's `$ErrorActionPreference="Stop"` treated them as errors. Bypassing the script and calling PyInstaller directly worked. The single-file exe is 105 MB, MD5 `62246cf9...`, and the board image inside verified as the new one.
 
 ## 6. Delivery Bundle: Manual, Sources and Factory Image
+
+Everything below is published at **[github.com/bi4wmslabs/BI4WMS-DAQ](https://github.com/bi4wmslabs/BI4WMS-DAQ)** — firmware source, host software source, the compiled `firmware.bin`, the factory flashing image and the manuals. The README uses the BI4WMS-DAQ board photo as its header; that repository is the canonical home for the release.
 
 A 13-chapter product and host manual (Markdown + Word) was written alongside, covering hardware interfaces, both connection modes, acquisition parameters, HTTP download, OTA upgrade, SCPI command reference, data formats and WAV conversion, and troubleshooting. Another conversion trap: angle-bracket text like `<device name>` and `<points>` was eaten by the XML parser as tags; rewriting those with plain wording cleared verification.
 
